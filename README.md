@@ -9,4 +9,4 @@ Banana Prompts offers a comprehensive solution leveraging advanced AI technology
 - AI-powered intelligent content generation
 - Easy to use, jumpstart your content creation immediately
 
-Link: ![Banana Prompts](https://bananaprompts.app)
+Link: [Banana Prompts](https://bananaprompts.app)
